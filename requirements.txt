@@ -1,0 +1,6 @@
+python-dotenv
+huggingface-hub
+transformers
+gradio
+torch
+sentencepiece
